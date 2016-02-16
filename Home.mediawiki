@@ -1,0 +1,5 @@
+==Pygame Functions==
+
+This library adds onto Pygame to provide a simpler way to create, manage and display graphics in Python projects.
+
+You will need to have installed [https://www.python.org/downloads/ Python] and [https://bitbucket.org/pygame/pygame/downloads Pygame] to use pygame_functions.py
