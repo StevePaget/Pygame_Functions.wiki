@@ -1,9 +1,9 @@
-Sound effects in wghs are objects. You make them by loading WAVs, store them as variables, then play them as needed.
+Sound effects in pygame_functions are objects. You make them by loading WAVs, store them as variables, then play them as needed.
 
 You should not re-make a sound every time you want to play it. Make the sound object once at the start of the program, then play it.
 
 Music is different. MP3 or OGG files can be streamed directly, paused and restarted.
-There are more features in Pygame for fading music, queuing tracks etc. At the moment, only the basics are implemented in wghs.
+There are more features in Pygame for fading music, queuing tracks etc. At the moment, only the basics are implemented in pygame_functions.
 
 See:
 
