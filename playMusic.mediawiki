@@ -1,0 +1,15 @@
+===Plays an existing Music object===
+----
+===Syntax:===
+<code>playMusic()</code>
+
+'''Note:'''
+
+The music file must have been previously loaded with [[makeMusic]].
+
+
+If the music stream was previously paused, this will pick up where it left off.
+
+
+
+

@@ -1,0 +1,12 @@
+===Pauses the program for a set time===
+----
+===Syntax:===
+<code>pause(milliseconds, allowEdits)</code>
+
+Where:
+
+''milliseconds'' is an integer representing the length of pause.<br/>
+''allowEdits'' is a boolean value. True means that pressing Esc during the pause closes the program. (This is the default)
+
+eg.<br/>
+<code>pause(2000, False)</code>

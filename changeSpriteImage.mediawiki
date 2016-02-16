@@ -1,0 +1,10 @@
+===Changes the image displayed on a sprite===
+----
+===Syntax:===
+<code>changeSpriteImage(yourSpriteName, image)</code>
+
+Where:
+
+''yourSpriteName'' is an existing sprite object.
+
+''image'' is a previously created image object. (see [[makeImage]])

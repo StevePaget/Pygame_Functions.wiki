@@ -1,0 +1,14 @@
+===Makes a graphical window===
+----
+===Syntax===
+<code>screenSize(width, height, x (optional), y (optional))</code>
+
+Where:
+
+''width'' is an integer, representing the width of the desired window, in pixels.<br/>
+''height'' is an integer, representing the height of the desired window, in pixels.<br/>
+''x'' is an integer, representing the horizontal position of the window.<br/>
+''y'' is an integer, representing the vertical position of the window.<br/>
+
+
+If ''x'' and ''y'' are omitted, the window will be positioned in the center of the screen.

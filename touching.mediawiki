@@ -1,0 +1,16 @@
+===Detects collision between two sprites===
+----
+===Syntax:===
+<code>touching(sprite1, sprite2)</code>
+
+Where:
+
+''sprite1'' and ''sprite2'' are existing sprites.
+
+Returns '''True''' if the two sprites are touching (pixel perfect), and '''False''' if they are not.
+
+eg:
+
+ <nowiki>if touching(batSprite, ballSprite):
+       #do something that means the ball hit the bat!
+</nowiki>

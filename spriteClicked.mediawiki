@@ -1,0 +1,18 @@
+===Detects when the user has clicked on a sprite===
+----
+===Syntax:===
+<code>spriteClicked(yourSpriteName)</code>
+
+Where:
+
+''yourSpriteName'' is an existing sprite.
+
+'''Note:''' wghs is not an "event" driven interface.
+
+spriteClicked returns '''True''' if the left mousebutton is ''currently'' being held down and the mouse is ''currently'' over the named sprite. You will have to call this check very regularly to catch the user while they are clicking.
+
+Eg.
+
+ <nowiki>if spriteClicked(fireButton):
+       #do something that means they clicked fire!
+ </nowiki>

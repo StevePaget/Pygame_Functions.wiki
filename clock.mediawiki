@@ -1,0 +1,15 @@
+===Returns the number of milliseconds since the start of the program===
+----
+===Syntax:===
+<code>clock()</code>
+
+'''Note:''' The timer is reset to zero when wghs is imported.
+
+This can be used to ensure that a certain event happens at set intervals.<br/>
+eg.<br/>
+ <nowiki>targetTime = 0
+ while True:
+      theTime = clock()
+      if theTime>targetTime:
+          targetTime = theTime + 2000
+          #this code should only happen every 2000 milliseconds</nowiki>

@@ -1,0 +1,10 @@
+===Creates a sprite object, which can be given a label just like a variable.===
+----
+===Syntax:===
+<code>yourSpriteName = makeSprite("filename")</code>
+
+Where:
+
+''filename'' refers to the image file that forms the sprite's image.
+
+Note: The sprite is not displayed until [[showSprite]] is called.

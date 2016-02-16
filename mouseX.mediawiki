@@ -1,0 +1,11 @@
+===Returns the x position of the mouse===
+----
+===Syntax:===
+<code>mouseX()</code>
+
+Returns an integer value representing the position of the mouse, in pixels, from the left edge of the window.
+
+eg.
+
+<nowiki> print(  mouseX()  ) </nowiki>
+

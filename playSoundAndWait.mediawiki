@@ -1,0 +1,10 @@
+===Plays a sound object. Program pauses until it is over===
+----
+===Syntax:===
+<code>playSoundAndWait(yourSoundName)</code>
+
+Where:
+
+''yourSoundName'' is an existing sound object, made with [[makeSound]].
+
+'''Note:''' To have the program continue while the sound plays, use [[playSound]]

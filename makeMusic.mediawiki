@@ -1,0 +1,13 @@
+===Makes a Music object===
+----
+====Syntax:====
+<code>makeMusic(filename)</code>
+
+Where:
+
+''filename'' is a string representing a sound file. MP3 or OGG files are acceptable. Pygame recommends the use of OGG due to known issues on some systems. 
+
+'''Note:''' The sound does not play until [[playMusic]] is called. Only one music stream can be played at a time.
+
+eg.
+<code>makeMusic("action.mp3")</code>

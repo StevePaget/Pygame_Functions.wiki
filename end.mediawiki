@@ -1,0 +1,6 @@
+===Closes the graphics window===
+----
+===Syntax:===
+<code>end()</code>
+
+'''Note:''' Any graphical commands which appear after the window has closed will raise an error.

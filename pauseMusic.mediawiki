@@ -1,0 +1,7 @@
+===Pauses the currently playing music===
+----
+===Syntax:===
+<code>pauseMusic()</code>
+
+'''Note:''' When [[playMusic]] is used to restart the track, the music will continue where it was paused. If you wish to start again, use [[rewindMusic]]
+

@@ -1,0 +1,14 @@
+Sprites are images which can move.
+
+The following commands are used to manage Sprites in wghs:
+
+*[[makeSprite]]
+*[[showSprite]]
+*[[hideSprite]]
+*[[changeSpriteImage]]
+*[[killSprite]]
+*[[moveSprite]]
+*[[rotateSprite]]
+*[[touching]]
+*[[spriteClicked]]
+

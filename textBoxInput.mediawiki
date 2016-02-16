@@ -1,0 +1,13 @@
+===Gets a text input from a TextBox===
+----
+===Syntax:===
+<code>textBoxInput(yourTextBoxName)</code>
+
+Where:
+
+''yourTextBoxName'' is a previously created TextBox object.
+
+When this is called, the program will give focus to the TextBox and wait until the user types something and presses Enter. Then it returns the string value of whatever was entered.
+
+eg:
+<code>playerName = textBoxInput(nameBox)</code>

@@ -1,0 +1,4 @@
+===Removes a sprite permanently===
+----
+===Syntax:===
+<code>killSprite(yourSpriteName)</code>

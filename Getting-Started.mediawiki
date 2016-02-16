@@ -1,0 +1,13 @@
+wghs.py does not require installation, but must exist in the same folder as your project.
+To use the wghs functions add the following as the first line in your program:
+
+<code>from wghs import *</code>
+
+Once imported, the next step is to create a graphics window using [[screenSize]]
+Choose your background colour using [[setBackgroundColour]]
+All wghs commands require a graphics window to be created first.
+
+
+The window will disappear when the program ends.
+
+To prevent this, end your program with [[endWait]]

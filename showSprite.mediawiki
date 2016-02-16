@@ -1,0 +1,11 @@
+===Displays a previously created sprite.===
+----
+===Syntax:===
+<code>showSprite(yourSpriteName)</code>
+
+Where:
+
+''yourSpriteName'' is a sprite object created with [[makeSprite]]
+
+
+Note: The default position for a sprite is 0,0, until [[moveSprite]] is called.

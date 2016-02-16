@@ -1,0 +1,13 @@
+===Draws an ellipse===
+----
+===Syntax:===
+<code>drawEllipse(xpos, ypos, width, height, colour, lineWidth)</code>
+
+Where:
+
+''xpos, ypos'' are integers representing the x and y coordinates of the centre point.<br/>
+''width'' and ''height'' are integers representing the dimensions of the ellipse.<br/>
+''colour'' is a wghs colour value. (See [[Colours]])<br/>
+''lineWidth'' is an integer representing the line width in pixels. A value of 0 gives a filled ellipse (this is the default)<br/>
+
+'''Note:''' Pygame does not handle very thick lines very well.

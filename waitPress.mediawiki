@@ -1,0 +1,6 @@
+===Makes the program pause until a key is pressed, and returns a numerical code for that key===
+----
+===Syntax:===
+<code>key = waitPress()</code>
+
+'''Note:''' To see the key codes used, view the demo file KeyCodes.

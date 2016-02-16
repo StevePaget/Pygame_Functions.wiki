@@ -1,0 +1,8 @@
+wghs includes some commands to help control the flow of the program, including timing.
+
+*[[pause]]<br/>
+*[[clock]]<br/>
+*[[tick]]<br/>
+*[[waitPress]]<br/>
+*[[endWait]]<br/>
+*[[end]]<br/>

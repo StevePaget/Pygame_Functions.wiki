@@ -1,0 +1,10 @@
+===Plays an existing sound object===
+----
+===Syntax:===
+<code>playSound(yourSoundName)</code>
+
+Where:
+
+''yourSoundName'' is an existing sound object, made with [[makeSound]].
+
+'''Note:''' the program does not pause while the sound is playing, unlike the alternative function [[playSoundAndWait]].

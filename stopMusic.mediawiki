@@ -1,0 +1,5 @@
+===Stops the current music stream.===
+----
+===Syntax:===
+<code>stopMusic()</code>
+

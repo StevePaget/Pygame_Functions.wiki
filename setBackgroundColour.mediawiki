@@ -1,0 +1,10 @@
+===Sets the background colour of the graphical window===
+----
+===Syntax:===
+<code>setBackgroundColour("white")</code>
+
+The colour string can be replaced by any of the 140 [http://www.w3schools.com/html/html_colornames.asp HTML colour names].
+
+Alternatively, you can specify the RGB value of the colour you want by sending a list of three values.<br/>
+Eg.<br/>
+<code>setBackgroundColour( [255, 50, 100] ) </code>

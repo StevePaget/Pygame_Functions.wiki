@@ -1,0 +1,14 @@
+===Moves a previously created sprite to a given position.===
+----
+=== Syntax:===
+<code>moveSprite(yourSpriteName, x, y)</code>
+
+Where:
+
+
+''yourSpriteName'' is a previously created sprite object.
+
+
+''x'' is an integer, representing a distance from the left margin.<br/>
+''y'' is an integer, representing a distance from the top margin.
+

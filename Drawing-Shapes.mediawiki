@@ -1,0 +1,10 @@
+wghs has a set of drawing tools that can be used for drawing shapes directly onto the background of the screen. These shapes cannot be moved like sprites can. They remain there until the screen is cleared.
+
+* [[drawLine]]
+* [[drawRect]]
+* [[drawEllipse]]
+* [[drawTriangle]]
+* [[drawPolygon]]
+* [[clearShapes]]
+
+

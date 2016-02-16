@@ -1,0 +1,11 @@
+===Rotates a sprite relative to its original angle===
+----
+===Syntax:===
+<code>rotateSprite(yourSpriteName, angle)</code>
+
+Where:
+
+''yourSpriteName'' is an existing sprite object.<br/>
+''angle'' is an angle, in degrees, travelling anti-clockwise.
+
+'''Note''': The angle rotated is based on the ''original'' image, not the most recent angle. Rotations do not add up each time it is called.

@@ -1,0 +1,12 @@
+===Limits the program loop to a set number of frames per second===
+----
+===Syntax:===
+<code>tick(fps)</code>
+
+Where:
+
+''fps'' is an integer representing the desired number of frames per second.
+
+This function, placed in a loop, will prevent the loop from occurring more than the set number of times per second. Useful for limiting the speed of an animation independent of the speed of the computer.
+
+'''Note:''' if the other code inside the loop takes longer to execute than the desired fps, this will have no effect.

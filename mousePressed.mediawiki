@@ -1,0 +1,8 @@
+===Detect whether the left mouse button is pressed===
+----
+===Syntax:===
+<code>mousePressed()</code>
+
+Returns True if the left mouse button is down when the function is called. False otherwise.
+
+'''Note:''' At present there is no detection of other mouse buttons. Possible future feature.

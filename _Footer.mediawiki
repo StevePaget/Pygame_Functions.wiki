@@ -1,0 +1,10 @@
+===Guides:===
+
+{| class="wikitable"
+|-
+| [[Getting Started]] || [[Using Sprites]] || [[Using Sound]] ||
+|-
+| [[Outputting Text]] || [[Drawing Shapes]] ||  [[Input]] || [[Time and Flow]]
+|}
+
+

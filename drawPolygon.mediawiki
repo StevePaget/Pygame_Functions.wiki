@@ -1,0 +1,14 @@
+===Draws a polygon based on a series of points===
+----
+===Syntax:===
+<code>drawPolygon(pointlist, colour, linewidth)</code>
+
+Where:
+
+''pointlist'' is a list containing pairs of x,y coordinates.<br/>
+For example: <code> [ (100,100), (150,200), (200,350), (100,400) ]</code><br/>
+The points are taken in order, and lines drawn between them.
+
+''colour'' is a wghs colour.<br/>
+''linewidth'' is an integer representing the thickness of the line in pixels. A value of 0 gives a filled polygon.
+

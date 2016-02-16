@@ -1,0 +1,14 @@
+===Makes a sound object===
+----
+===Syntax:===
+<code>yourSoundName = makeSound(filename)</code>
+
+Where:
+
+''filename'' is a string representing a sound file. wav or ogg files are acceptable. (note: mp3 is not supported)
+
+'''Note:''' The sound does not play until [[playSound]] is called.
+
+eg.
+<code>bangSound = makeSound("Bang.wav")</code>
+

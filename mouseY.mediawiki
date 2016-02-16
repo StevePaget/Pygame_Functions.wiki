@@ -1,0 +1,10 @@
+===Returns the y position of the mouse===
+----
+===Syntax:===
+<code>mouseY()</code>
+
+Returns an integer value representing the position of the mouse, in pixels, from the top edge of the window.
+
+eg.
+
+<nowiki> print(  mouseY()  ) </nowiki>

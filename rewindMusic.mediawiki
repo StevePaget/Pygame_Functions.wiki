@@ -1,0 +1,5 @@
+===Rewinds the current music stream to the beginning.===
+----
+===Syntax:===
+<code>rewindMusic()</code>
+

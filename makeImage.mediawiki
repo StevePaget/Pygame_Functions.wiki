@@ -1,0 +1,10 @@
+===Stores an image for later use. Suitable for animation.===
+----
+===Syntax:===
+<code>yourImageName = makeImage(filename)</code>
+
+Where:
+
+''filename'' is the name of an image file, stored in the same folder as your project.
+
+This image object can be used in sprite animation, using [[changeSpriteImage]]

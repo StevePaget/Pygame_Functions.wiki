@@ -1,0 +1,6 @@
+To display text on the screen, use labels.
+
+*[[makeLabel]]
+*[[showLabel]]
+*[[moveLabel]]
+*[[changeLabel]]

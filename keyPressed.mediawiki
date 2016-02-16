@@ -1,0 +1,16 @@
+===Checks for a particular key press (or any key)===
+----
+===Syntax:===
+<code>keyPressed(key)</code>
+
+Where:
+
+''key'' is a string containing the name of a key (see [[key names]]). Alternatively, this can be left out and it will check any key.
+
+''''Note:'''' Returns True if the key is pressed at the time the function is called. False otherwise.
+
+eg.<br/>
+ <nowiki>if keyPressed("Space"):
+       #jump, or something cool!
+ </nowiki>
+

@@ -1,0 +1,6 @@
+===Clears all drawn shapes from the background===
+----
+===Syntax:===
+<code>clearShapes()</code>
+
+Does not affect sprites.

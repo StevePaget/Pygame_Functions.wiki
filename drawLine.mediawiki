@@ -1,0 +1,13 @@
+===Draws a straight line===
+----
+===Syntax:===
+<code>drawLine(x1, y1, x2, y2, colour, lineWidth)</code>
+
+Where:
+
+''x1, y1'' are integers representing the x and y coordinates of one end of the line.<br/>
+''x2, y2'' are integers representing the x and y coordinates of the other end of the line.<br/>
+''colour'' is a wghs colour value. (See [[Colours]])<br/>
+''lineWidth'' is an integer representing the line width in pixels. (Optional. Default is 1)<br/>
+
+'''Note:''' Pygame does not handle very thick lines very well.

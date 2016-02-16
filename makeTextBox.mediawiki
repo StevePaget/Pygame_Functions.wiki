@@ -1,0 +1,19 @@
+===Creates a TextBox for user input===
+----
+===Syntax:===
+<code>yourTextBoxName = makeTextBox(xpos, ypos, width, case (optional), startingText (optional))</code>
+
+Where:
+
+''xpos'' is an integer representing position of the TextBox from the left edge of the window.<br/>
+''ypos'' is an integer representing position of the TextBox from the top edge of the window.<br/>
+''width'' is an integer representing width of the textbox.<br/>
+''case'' is an integer representing case rule of the textbox:<br/>
+*0 means that letters can be capitalised using Shift as normal. This is the default.
+*1 means that all letters will be forced to be lowercase.
+*2 means that all letters will be forced to be uppercase.<br/>
+''startingtext'' is a string representing the hint text that appears in the box. The default is "Please type here".
+
+----
+'''Note:''' This function is used to make a TextBox object. It does not get the input. For that you need [[textBoxInput]]. You should only make a particular TextBox once, rather than each time you want to take an input.
+

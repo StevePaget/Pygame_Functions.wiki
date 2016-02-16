@@ -1,0 +1,16 @@
+===Draws a triangle===
+----
+===Syntax:===
+<code>drawTriangle(x1, y1, x2, y2, x3, y3, colour, lineWidth)</code>
+
+Where:
+
+The triangle consists of three points.
+
+''x1, y1'' are integers representing the x and y coordinates of one of the points.<br/>
+''x2, y2'' are integers representing the x and y coordinates of another point. The order does not matter.<br/>
+''x3, y3'' are integers representing the x and y coordinates of the final point.<br/>
+''colour'' is a wghs colour value. (See [[Colours]])<br/>
+''lineWidth'' is an integer representing the line width in pixels. A value of 0 gives a filled ellipse (this is the default)<br/>
+
+'''Note:''' Pygame does not handle very thick lines very well.

@@ -1,0 +1,26 @@
+Input takes several forms, depending on the type of control you want to give your user.
+
+===Keyboard Control===
+
+For example, a game character controlled by keys. For this use:
+
+*[[keyPressed]]
+*[[waitPress]]
+
+===Text Input===
+
+If the user needs to type text into on-screen boxes, use:
+
+*[[makeTextBox]]
+*[[textBoxInput]]
+
+===Mouse Input===
+
+To track the mouse on the screen and detect clicks, use:
+
+*[[mouseX]]
+*[[mouseY]]
+*[[mousePressed]]
+*[[spriteClicked]]
+
+
