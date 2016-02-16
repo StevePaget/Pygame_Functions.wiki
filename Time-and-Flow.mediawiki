@@ -1,4 +1,4 @@
-wghs includes some commands to help control the flow of the program, including timing.
+pygame_functions includes some commands to help control the flow of the program, including timing.
 
 *[[pause]]<br/>
 *[[clock]]<br/>
