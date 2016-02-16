@@ -4,7 +4,9 @@ To use the functions add the following as the first line in your program:
 <code>from pygame_functions import *</code>
 
 Once imported, the next step is to create a graphics window using [[screenSize]]
+
 Choose your background colour using [[setBackgroundColour]]
+
 All pygame_functions commands require a graphics window to be created first.
 
 
