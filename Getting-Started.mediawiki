@@ -7,7 +7,10 @@ Once imported, the next step is to create a graphics window using [[screenSize]]
 
 Choose your background colour using [[setBackgroundColour]]
 
+
 All pygame_functions commands require a graphics window to be created first.
+
+
 
 
 The window will disappear when the program ends.
