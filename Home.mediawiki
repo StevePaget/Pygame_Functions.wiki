@@ -1,4 +1,4 @@
-==Pygame Functions==
+==Pygame_Functions==
 
 This library adds onto Pygame to provide a simpler way to create, manage and display graphics in Python projects.
 
