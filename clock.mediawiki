@@ -3,7 +3,7 @@
 ===Syntax:===
 <code>clock()</code>
 
-'''Note:''' The timer is reset to zero when wghs is imported.
+'''Note:''' The timer is reset to zero when pygame_functions is imported.
 
 This can be used to ensure that a certain event happens at set intervals.<br/>
 eg.<br/>
