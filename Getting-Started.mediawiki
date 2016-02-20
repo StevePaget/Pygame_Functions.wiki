@@ -15,3 +15,6 @@ All pygame_functions commands require a graphics window to be created first.
 The window will disappear when the program ends.
 
 To prevent this, end your program with [[endWait]]
+
+====Video Tutorial====
+https://youtu.be/gmBW_AVDsNY?list=PLeOSHd3t9lzKr4O3A3Q7OZyf8QwyCALyn
