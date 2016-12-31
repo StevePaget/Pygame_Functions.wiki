@@ -1,4 +1,4 @@
-===Rotates and scales a sprite relative to its original image===
+===Rotates and resizes a sprite relative to its original image===
 ----
 ===Syntax:===
 <code>transformSprite(yourSpriteName, angle, scale)</code>
