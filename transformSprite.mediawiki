@@ -11,14 +11,14 @@ Where:
 
 '''Note''': The angle and scale is based on the ''original'' image, not the most recent angle or current size. Rotations do not add up each time it is called.
 
-eg.
-''transformSprite(player, 0, 2)''</br>
+eg.<br/>
+''transformSprite(player, 0, 2)''<br/>
 This will double the size of the sprite but leave the angle unchanged.
 
-''transformSprite(player, 90, 1)''</br>
+''transformSprite(player, 90, 1)''<br/>
 This will rotate the player sprite 90 degrees but leave the size unchanged.
 
-''transformSprite(player, 180, 0.25)''</br>
+''transformSprite(player, 180, 0.25)''<br/>
 This will rotate the player sprite 180 degrees and shrink it to a quarter the original size.
 
 
