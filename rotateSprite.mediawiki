@@ -1,4 +1,4 @@
-===NOTE: This command is deprecated. You should use transformSprite instead===
+===NOTE: This command is deprecated. You should use [[transformSprite]] instead===
 
 ===Rotates a sprite relative to its original angle===
 ----
