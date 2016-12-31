@@ -8,7 +8,7 @@ The following commands are used to manage Sprites in pygame_functions:
 *[[changeSpriteImage]]
 *[[killSprite]]
 *[[moveSprite]]
-*[[rotateSprite]]
+*<s>[[rotateSprite]] </s>
 *[[touching]]
 *[[spriteClicked]]
 
