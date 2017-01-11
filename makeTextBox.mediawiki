@@ -1,7 +1,7 @@
 ===Creates a TextBox for user input===
 ----
 ===Syntax:===
-<code>yourTextBoxName = makeTextBox(xpos, ypos, width, case (optional), startingText (optional), maxLength (optional), fontSize (optional))</code>
+<code>yourTextBoxName = makeTextBox(xpos, ypos, width, case*, startingText*, maxLength*, fontSize*)</code>
 
 Where:
 
