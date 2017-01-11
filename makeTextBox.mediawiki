@@ -3,6 +3,8 @@
 ===Syntax:===
 <code>yourTextBoxName = makeTextBox(xpos, ypos, width, case*, startingText*, maxLength*, fontSize*)</code>
 
+''parameters marked * are optional''
+
 Where:
 
 ''xpos'' is an integer representing position of the TextBox from the left edge of the window.<br/>
