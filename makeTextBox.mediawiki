@@ -1,7 +1,7 @@
 ===Creates a TextBox for user input===
 ----
 ===Syntax:===
-<code>yourTextBoxName = makeTextBox(xpos, ypos, width, case (optional), startingText (optional))</code>
+<code>yourTextBoxName = makeTextBox(xpos, ypos, width, case (optional), startingText (optional), maxLength (optional), fontSize (optional))</code>
 
 Where:
 
@@ -13,6 +13,8 @@ Where:
 *1 means that all letters will be forced to be lowercase.
 *2 means that all letters will be forced to be uppercase.<br/>
 ''startingtext'' is a string representing the hint text that appears in the box. The default is "Please type here".
+''maxLength'' is the maximum number of characters. Zero (the default) means "no limit"
+''fontSize'' is the font size of the text. The box will scale vertically to accommodate the text.
 
 ----
 '''Note:''' This function is used to make a TextBox object. It does not get the input. For that you need [[textBoxInput]]. You should only make a particular TextBox once, rather than each time you want to take an input.
