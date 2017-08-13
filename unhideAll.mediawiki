@@ -1,0 +1,9 @@
+===Unhides all sprites===
+----
+===Syntax:===
+<code>unhideAll()</code>
+
+This returns all sprites that were previously hidden using [[hideAll]] or using [[hideSprite]]
+
+It does not display sprites that have never been shown.
+
