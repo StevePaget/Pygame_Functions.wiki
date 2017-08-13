@@ -8,3 +8,5 @@ Where:
 
 
 Note: The sprite object still exists and can be shown again with [[showSprite]]
+
+To hide all sprites at once, use [[hideAll]]
