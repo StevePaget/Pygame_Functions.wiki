@@ -3,4 +3,6 @@
 ===Syntax:===
 <code>hideAll()</code>
 
-Hides all sprites on the screen. This is only temporary. Individual sprites can be shown again with [[showSprite]].
+Hides all sprites on the screen. This is only temporary. 
+
+Individual sprites can be shown again with [[showSprite]] or all the sprites can be brought back with [[unhideAll]].
