@@ -1,4 +1,4 @@
-In pygame_functions, colours can be specified by any of the 140 HTML colour names. (see [http://www.w3schools.com/html/html_colornames.asp this list]).
+In pygame_functions, colours can be specified by any of the 140 HTML colour names. (see [[http://www.w3schools.com/html/html_colornames.asp|this list]]).
 
 Alternatively, you can specify the RGB value of the colour you want by sending a list of three values.<br/>
 In the RGB system, you describe a colour using three numbers, representing Red, Green and Blue (in that order).<br/>
