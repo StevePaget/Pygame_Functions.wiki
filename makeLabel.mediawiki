@@ -1,0 +1,25 @@
+===Makes a control for displaying text===
+----
+===Syntax:===
+<code>makeLabel(text, fontSize, xpos, ypos, fontColour='black', font='Arial', background='clear')</code>
+
+Where:
+
+''text'' is the initial text to display in the label (this can be changed later).<br/>
+''fontsize'' is an integer representing the font size of the text.<br/>
+''xpos'' is the x coordinate of the top left corner of the label.<br/>
+''ypos'' is the y coordinate of the top left corner of the label.<br/>
+''fontColour'' is an optional name of a colour, or an RGB list. Black is the default<br/>
+''font'' is an optional name of an installed font. Arial is default<br/>
+''background'' is an optional name of a colour or an RGB list. The default label has no background.<br/>
+<br/>
+<br/>
+Here is an example:<br/>
+<br/>
+<code>instructionsLabel = makeLabel("Instructions will go here", 18, 50, 50)</code><br/>
+<br/>
+This will make a label, called instructionsLabel, which you can then change to suit your needs.<br/>
+Once created, you can show, hide, move and alter the contents of a label.<br/>
+<br/>
+'''You should not recreate the label each time you want to change it.'''<br/>
+If you do, you will effectively create a new label which steals the same name, and the original label will carry on being displayed.
