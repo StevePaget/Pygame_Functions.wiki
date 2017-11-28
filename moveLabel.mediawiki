@@ -1,0 +1,10 @@
+===Moves a previously created text label===
+----
+===Syntax:===
+<code>moveLabel(labelName, xpos, ypos)</code>
+
+Where:
+
+''labelName'' is the name of a label which was previously created using [[makeLabel]]
+''xpos'' is the x coordinate of the new position, taken as the topleft corner of the label.
+''ypos'' is the y coordinate of the new position, taken as the topleft corner of the label.
