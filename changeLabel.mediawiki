@@ -1,0 +1,15 @@
+===Changes the contents or appearance of a text label===
+----
+===Syntax:===
+<code>changeLabel(labelName, newText, fontColour=None, background=None)</code>
+
+Where:
+
+''labelName'' is a previously created text label.<br/>
+''newText'' is the text to display, replacing the previous contents.<br/>
+''fontColour'' is an optional colour name or RGB list.<br/>
+''background'' is an optional colour name or RGB list.<br/>
+<br/>
+The best way to use text labels is to create one in each area of the screen where text will appear, such as your ''score'' label, your ''lives'' label and perhaps an ''instructions'' box or a ''alerts'' box. These can be hidden when not needed and shown when required. The contents can be changed to suit the circumstances.<br/>
+<br/>
+This is preferably to creating new labels on the fly.
