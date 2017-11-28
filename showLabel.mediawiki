@@ -1,0 +1,8 @@
+===Shows a previously created text label===
+----
+===Syntax:===
+<code>showLabel(labelName)</code>
+
+Where:
+
+''labelName'' is the name of a label which was previously created using [[makeLabel]]
