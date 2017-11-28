@@ -19,7 +19,7 @@ Here is an example:<br/>
 <code>instructionsLabel = makeLabel("Instructions will go here", 18, 50, 50)</code><br/>
 <br/>
 This will make a label, called instructionsLabel, which you can then change to suit your needs.<br/>
-Once created, you can show, hide, move and alter the contents of a label.<br/>
+Once created, you can [[showLabel|show]], hide, move and alter the contents of a label.<br/>
 <br/>
 '''You should not recreate the label each time you want to change it.'''<br/>
 If you do, you will effectively create a new label which steals the same name, and the original label will carry on being displayed.
