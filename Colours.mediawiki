@@ -1,9 +1,5 @@
 In pygame_functions, colours can be specified by any of the 140 HTML colour names. (see [https://www.w3schools.com/colors/colors_names.asp this list]).
 
 Alternatively, you can specify the RGB value of the colour you want by sending a list of three values.<br/>
-In the RGB system, you describe a colour using three numbers, representing Red, Green and Blue (in that order).<br/>
-Each number can range from 0 to 255, where 0 is none of that colour and 255 is the maximum.
 
-eg:
-<code>[255, 0, 100]<code><br/>
-This would mean 255 Red, 0 Green and 100 Blue. This would result in reddish purple.
+To calculate the RGB values for a desired colour, use a [https://www.w3schools.com/colors/colors_rgb.asp picker tool]
