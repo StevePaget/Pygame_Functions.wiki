@@ -1,4 +1,4 @@
-===Changes the title in the window title bar===
+===Changes the text in the window title bar===
 ----
 ===Syntax:===
 <code>setWindowTitle(title)</code>
