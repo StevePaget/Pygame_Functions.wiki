@@ -1,0 +1,11 @@
+===Changes the icon in the window title bar===
+----
+===Syntax:===
+<code>setIcon(imagefile)</code>
+
+Where:
+
+''imagefile'' is a string containing a filename of an image (and path, if necessary).<br/>
+<br/>
+For best results, your image file should be a 32x32 image.
+This has only been tested with a Windows environment. If you encounter a problem, please raise an issue.
