@@ -12,4 +12,6 @@ Where:
 <br/>
 The best way to use text labels is to create one in each area of the screen where text will appear, such as your ''score'' label, your ''lives'' label and perhaps an ''instructions'' box or a ''alerts'' box. These can be hidden when not needed and shown when required. The contents can be changed to suit the circumstances.<br/>
 <br/>
-This is preferably to creating new labels on the fly.
+This is preferably to creating new labels on the fly.<br>
+<br>
+'''Multi-Line text'''<br>The text in the label can have multiple lines. Lines will be broken wherever the '''<nowiki><br></nowiki>''' tag appears. The width of the label will be set to the longest line of text. The height will stretch to accommodate all lines.
