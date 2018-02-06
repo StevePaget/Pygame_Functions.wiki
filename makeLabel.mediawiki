@@ -5,7 +5,7 @@
 
 Where:
 
-''text'' is the initial text to display in the label (this can be changed later).<br/>
+''text'' is the initial text to display in the label. This can be changed later. Also can contain multiple lines (see below)<br/>
 ''fontsize'' is an integer representing the font size of the text.<br/>
 ''xpos'' is the x coordinate of the top left corner of the label.<br/>
 ''ypos'' is the y coordinate of the top left corner of the label.<br/>
@@ -22,4 +22,6 @@ This will make a label, called instructionsLabel, which you can then change to s
 Once created, you can [[showLabel|show]], [[hideLabel|hide]], [[moveLabel|move]] and [[changeLabel|alter the contents]] of a label.<br/>
 <br/>
 '''You should not recreate the label each time you want to change it.'''<br/>
-If you do, you will effectively create a new label which steals the same name, and the original label will carry on being displayed.
+If you do, you will effectively create a new label which steals the same name, and the original label will carry on being displayed.<br/><br/>
+<br/>
+'''Multi-Line text'''<br>The text in the label can have multiple lines. Lines will be broken wherever the '''<nowiki><br></nowiki>''' tag appears. The width of the label will be set to the longest line of text. The height will stretch to accommodate all lines.
