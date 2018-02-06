@@ -12,4 +12,13 @@ When this is called, the program will give focus to the TextBox and wait until t
 eg:
 <code>playerName = textBoxInput(nameBox)</code>
 
-h1. Advanced
+<br>
+===Advanced Syntax:===
+
+<code>textBoxInput(yourTextBoxName, ongoingFunction=None, [args]=None)</code><br>
+<br>
+Normally, the program waits while text is being entered. This means that any other activity on the screen will be paused. Timers will not update, animations will not occur.<br>
+If you want to avoid this, you can also send a function and a list of arguments to textBoxInput which will be continually called while the user is typing. You can also receive a return value from the ongoing function, which can be passed back to the main routine when the user presses 'enter'.<br>
+<br>
+For example, in a word game a timer can be running (and updating a label on screen) while the user types. If the time runs out while the user is typing, you can check the return value to see if the user's entry should be disregarded.<br>
+See the demos folder for an example of this.
