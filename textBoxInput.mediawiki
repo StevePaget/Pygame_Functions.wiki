@@ -11,3 +11,5 @@ When this is called, the program will give focus to the TextBox and wait until t
 
 eg:
 <code>playerName = textBoxInput(nameBox)</code>
+
+h1. Advanced
