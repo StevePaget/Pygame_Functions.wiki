@@ -1,0 +1,7 @@
+===Commits all sprite changes and draws to the screen===
+----
+===Syntax:===
+<code>updateDisplay()</code>
+
+
+Used in conjunction with setScreenRefresh(), 
