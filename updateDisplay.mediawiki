@@ -4,4 +4,4 @@
 <code>updateDisplay()</code>
 
 
-Used in conjunction with setScreenRefresh(), 
+Used in conjunction with [[setScreenRefresh]], 
