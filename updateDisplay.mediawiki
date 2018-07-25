@@ -3,6 +3,6 @@
 ===Syntax:===
 <code>updateDisplay()</code>
 
-Used in conjunction with [[setScreenRefresh]], this refreshes the screen and draws all the sprites in their new positions.
+Used in conjunction with [[setAutoUpdate]], this refreshes the screen and draws all the sprites in their new positions.
 Use this once during your main game loop.
 
