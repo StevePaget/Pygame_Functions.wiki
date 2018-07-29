@@ -10,3 +10,5 @@ The purpose of this is to make pygame_functions easy to use for students. When a
 This becomes unwieldy when large numbers of sprites are involved. For more complicated projects, it is more efficient to update the screen only once per game cycle.
 
 By putting ''setAutoUpdate(False)'' somewhere near the start of your code, pygame_functions will not update the screen when single changes to sprites are made. Instead, you must use [[updateDisplay]] to refresh the screen, usually at the end of your main game loop. This allows hundreds of sprites to be displayed and updated at once with little slowdown.
+
+See [[https://www.youtube.com/watch?v=SA0F6Huj9dg]] for more details
