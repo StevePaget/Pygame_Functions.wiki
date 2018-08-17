@@ -5,7 +5,7 @@
 
 Where:
 
-x is the horixontal shift in pixels
+x is the horixontal shift in pixels<br>
 y is the vertical shift in pixels
 
 ===Notes===
