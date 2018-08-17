@@ -1,0 +1,16 @@
+===Creates a background===
+----
+===Syntax:===
+<code>setBackgroundImage( ''imageFilename'' )</code>
+
+Where:
+
+imageFilename is one of the following:
+
+* a single string containing the path and filename of a compatible image (eg. <code>''images/grass.png''</code>)
+* a list of such strings. (eg. <code>[''images/grass1.png'' , ''images/grass2.png'' ])</code>
+* a two-dimensional list of image filenames. eg:
+
+<code>[ [''images/grass1.png'' , ''images/grass2.png''] , [''images/beach1.png'' , ''images/beach2.png''] ]</code>
+
+See [[scrollBackground]] for information about scrolling.
