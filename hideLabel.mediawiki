@@ -1,4 +1,4 @@
-===Hidesa previously created text label===
+===Hides a previously created text label===
 ----
 ===Syntax:===
 <code>hideLabel(labelName)</code>
