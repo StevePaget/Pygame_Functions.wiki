@@ -7,5 +7,5 @@ The program will print
 
 <code>Press ESC to quit</code>
 
-then it will wait. When Escape is pressed, the graphics window will be closed down.
+then it will wait. When Escape is pressed, or the window's close icon is clicked, the graphics window will be closed down.
 This is useful for short programs which may end very quickly, before you get a chance to see what has been drawn on the screen.
