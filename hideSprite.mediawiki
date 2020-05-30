@@ -4,7 +4,7 @@
 <code>hideSprite(yourSpriteName)</code>
 
 Where:
-''yourSpriteName'' is an existing sprite object
+''yourSpriteName'' is an existing sprite object, or a list of sprites.
 
 
 Note: The sprite object still exists and can be shown again with [[showSprite]]. 
